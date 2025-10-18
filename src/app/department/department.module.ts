@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { DepartmentService } from './department.service';
+import { DepartmentService } from './services/department.service';
 import { DepartmentController } from './department.controller';
 
 @Module({

@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { PayrollService } from './payroll.service';
+import { PayrollService } from './services/payroll.service';
 import { PayrollController } from './payroll.controller';
 
 @Module({
